@@ -66,11 +66,32 @@
                     <em>[MP  Chaptal 2024]</em> Ce qui a été fait est très bien fait. Aucune erreur d'homogénéité. Le sens physique est à aiguiser pour justifier certaines hypothèses, mais c'est un détail. La résolution de l'équation différentielle obtenue a été faite sur la base (cosh, sinh), ce qui n'était pas le plus malin. La khôlle reste, au bilan, très satisfaisante.
                 </p>
             </div><br><br>
-            <button id="downloadBtn">Télécharger</button><br><br>
+            <div id="corrige">
+                <h3>Corrigé</h3><br><br>
+                <div class="subject">
+                <p> 1.2 $$P_B=P_A V_A/V_B=8 \; bar$$
+                  $$T_C=T_A \left( P_B/P_C \right)^{1/\gamma -1}=506 \; K$$
+                  $$P_AP_C=P_DP_B \quad P_D=6,25 \; bar$$
+
+                  1.3 $$r_C=1-T_F/T_C=0,41$$
+
+                  1.4 Même valeur avec $Q_{AB}=nRT_Aln(V_B/V_A) \; , ...$<br><br>
+
+                  2.1 $$T_D=T_A \left( V_A/V_B \right)^{\gamma -1}=689 \; K$$
+                      $$P_B=P_A \left( V_A/V_B \right)^{\gamma}=18,4 \; bar$$
+                      $$B-C : \quad W=0=nR/(\gamma -1) (T_C-T_D)-Q \quad Q=n'E_e \quad T_C=2107 \; K \quad P_C=P_B T_C/T_B = 56,2 \; bar$$
+                      $$T_A/T_B=T_D/T_c \quad T_D = 917 \; K$$
+
+                  2.2 $$r=-W/Q=1+Q_{DA}/Q_{BC}=0,57$$
+                   
+                </p>
+                </div>
+            </div><br><br>
+            <button id="downloadBtn" class="button">Sujet Latex</button><br><br>
             <script>
-                // Lors du clic, redirige vers le PDF pré-généré
+                // Redirection vers le PDF lors du clic
                 document.getElementById('downloadBtn').addEventListener('click', function() {
-                window.location.href = 'pdf/exercice1.pdf';
+                window.location.href = 'latex/E1260720002.txt';
                 });
             </script>
         </div>
