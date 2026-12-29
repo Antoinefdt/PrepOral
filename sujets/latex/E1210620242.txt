@@ -1,0 +1,12 @@
+On considère une barre de longueur $L$, de section $S$ et de conductivité thermique $\lambda$. Elle relie deux thermostats aux températures $T_1$ et $T_2<T_1$. On se place en régime stationnaire.\\
+
+La barre est traversée par une densité volumique de courant $\overrightarrow{j_{th}}$.\\
+\textbf{1.a)} Quel est le sens physique de cette grandeur ? Quelle est son unité ?\\
+\textbf{1.b)} Enoncer la loi de \textsc{Fourier}.\\
+\textbf{1.c)} Retrouver l'unité de $\lambda$.\\
+
+\textbf{2.a)} Etablir l'équation différentielle à laquelle obéit la température. La résoudre.\\
+\textbf{2.b)} Calculer le flux thermique au travers d'une section de la barre.\\
+\textbf{2.c)} Exprimer la résistance thermique $R_{th}$ de la barre et donner son expression dans le cas étudié.\\
+
+\textbf{3.a)} Exprimer la variation d'entropie échangée $\delta S_e$ pendant un intervalle de temps $dt$, et en déduire la quantité élémentaire d'entropie créée $\delta S_c$ dans la barre. Commenter.
