@@ -1,0 +1,17 @@
+\underline{\textit{Exercice :}} Mines-Télécom $2024$
+
+\bigskip
+
+On considère une ailette de refroidissement en aluminium utilisée pour dissiper la chaleur d'un composant électronique. L'ailette a une longueur $L$ orientée selon l'axe $\overrightarrow{e_x}$, une largeur $w$ et une épaisseur $e$. La température à la base de l'ailette (en $x=0$) est $T_b$ et l'air ambiant est à $T_{\infty}$. On note $\lambda$ la conductivité thermique de l'aluminium, $\mu$ sa masse volumique, $c$ sa capacité calorifique et $h$ le coefficient conducto-convectif de \textsc{Newton} à l'interface entre air et l'aluminium.\\
+
+\textbf{1)} Exprimer le flux de chaleur par conduction à travers une portion infinitésimale de longueur $dx$ de l'ailette.\\
+
+\textbf{2)} Exprimer le flux de chaleur par convection à la surface de cette portion.\\
+
+\textbf{3)} Etablir une équation différentielle décrivant la distribution de la température $T(x,t)$ le long de l'ailette.\\
+
+\textbf{4)} Résoudre l'équation différentielle établie en supposant le régime stationnaire atteint.\\
+
+\textbf{5)} Calculer la puissance totale dissipée par l'ailette.\\
+
+\textbf{6)} Discuter de la forme et des dimensions de l'ailette permettant d'optimiser sa dissipation de chaleur. 
