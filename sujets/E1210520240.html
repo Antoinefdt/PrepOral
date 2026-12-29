@@ -71,12 +71,17 @@
                 <div class="subject">
                 <p> <em>1.</em> $$\delta Q_{\text{cond}} = w e(j_{x,\text{th}}(x)-j_{x,\text{th}}(x+dx))=
                     w e\lambda\frac{\partial^2 T}{\partial x^2} dx $$
-                     <em>2.</em> $$\delta Q_{\text{conv}} = -h(T-T_{\ïnfty})(2w+2e)dx$$
+                     <em>2.</em> $$\delta Q_{\text{conv}} = -h(T-T_{\infty})(2w+2e)dx$$
                      <em>3.</em> On pose $D = \lambda /(c \mu)$ : 
-                    $$ c \mu w e dx dT = w e\lambda\frac{\partial^2 T}{\partial x^2} dx dt
-                     -h(T-T_{\ïnfty})(2w+2e)dx dt$$
+                    $$ c \mu (w e dx) dT = w e\lambda\frac{\partial^2 T}{\partial x^2} dx dt
+                     -h(T-T_{\infty})(2w+2e)dx dt$$
                     $$\frac{\partial T}{\partial t} = D \frac{\partial^2 T}{\partial x^2} 
-                    -\frac{2h(w+e)}{c \mu w e}(T-T_{\ïnfty}) $$
+                    -\frac{2h(w+e)}{c \mu w e}(T-T_{\infty}) $$
+                    <em>4.</em> On pose $\delta = \sqrt{\frac{2h(w+e)}{w e\lambda}}$ :
+                    $$\frac{\partial^2 T}{\partial x^2} -\frac{1}{delta^2}(T-T_{\infty}) = 0 $$
+                    Les solutions physiques sont bornées et $T(0) = T_b$ :
+                    $$T(x) = (T_b- T_{\infty}) e^{-x/\delta} + T_{\infty} $$
+                    <em>5.</em> 
                 </p>
                 </div>
             </div><br><br>
