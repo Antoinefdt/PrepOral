@@ -69,11 +69,14 @@
             <div id="corrige">
                 <h3>Corrigé</h3><br><br>
                 <div class="subject">
-                <p> <em>1.</em> $\delta Q_tot = w e(j_{x,\text{th}}(x)-j_{x,\text{th}}(x+dx))=
-                    w e\lambda\frac{\partial^2 T}{\partial x^2} $
-                    <br><br>
-                     <em>2.</em>
-                   
+                <p> <em>1.</em> $$\delta Q_{\text{cond}} = w e(j_{x,\text{th}}(x)-j_{x,\text{th}}(x+dx))=
+                    w e\lambda\frac{\partial^2 T}{\partial x^2} dx $$
+                     <em>2.</em> $$\delta Q_{\text{conv}} = -h(T-T_{\ïnfty})(2w+2e)dx$$
+                     <em>3.</em> On pose $D = \lambda /(c \mu)$ : 
+                    $$ c \mu w e dx dT = w e\lambda\frac{\partial^2 T}{\partial x^2} dx dt
+                     -h(T-T_{\ïnfty})(2w+2e)dx dt$$
+                    $$\frac{\partial T}{\partial t} = D \frac{\partial^2 T}{\partial x^2} 
+                    -\frac{2h(w+e)}{c \mu w e}(T-T_{\ïnfty}) $$
                 </p>
                 </div>
             </div><br><br>
